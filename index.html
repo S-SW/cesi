@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>用户信息管理</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>📋 用户信息登记</h1>
+        <form id="userForm">
+            <div class="form-group">
+                <label for="name">姓名 *</label>
+                <input type="text" id="name" placeholder="请输入姓名" required />
+            </div>
+            <div class="form-group">
+                <label for="email">邮箱 *</label>
+                <input type="email" id="email" placeholder="请输入邮箱" required />
+            </div>
+            <div class="form-group">
+                <label for="phone">手机号</label>
+                <input type="tel" id="phone" placeholder="请输入手机号" />
+            </div>
+            <div class="form-group">
+                <label for="department">部门</label>
+                <input type="text" id="department" placeholder="请输入部门" />
+            </div>
+            <button type="submit">提交信息</button>
+        </form>
+        <div id="message" class="message"></div>
+        <hr />
+        <div style="display: flex; justify-content: space-between; align-items: center;">
+            <h2>📊 已登记用户</h2>
+            <button id="refreshBtn" class="btn-small">刷新</button>
+        </div>
+        <div id="userList">
+            <p style="color: #999;">暂无用户数据，请添加</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
